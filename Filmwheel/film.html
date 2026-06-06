@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filmwheel</title>
+    <link rel="icon" href="Logo.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="img"></div>
+    <div class="shadow"></div>
+
+    <div class="header">
+        <div class="header-left">
+            <img src="Logo.png" alt="Company logo">
+            <h1>Company Name</h1>
+        </div>
+        <div class="header-right">
+            <a href="">Feed</a>
+            <a href="">Pricing</a>
+            <a href="">Wishlist</a>
+            <div class="profile"><a href="">Б</a></div>
+        </div>
+    </div>
+
+    <div class="content">
+        <div class="film">
+            <div class="film-poster">
+                <img id="main-poster" src="avatar.png" alt="Avatar: Fire and Ash poster">
+            </div>
+
+            <div class="film-info">
+                <h1 id="main-title">Avatar: Fire and Ash</h1>
+                <h3 id="main-meta">2025 16+ 3h 17m</h3>
+                <h3 id="main-director">Director: James Cameron</h3>
+                <h3 id="main-actors">Actors: Sam Worthington, Zoe Saldana, Sigourney Weaver</h3>
+                <p id="main-description">Jake and Neytiri's family grapples with grief, encountering a new, aggressive Na'vi tribe, the Ash People, who are led by the fiery Varang, as the conflict on Pandora escalates and a new moral focus emerges.</p>
+
+                <div class="genre" id="main-genres">
+                    <h3>Shonen</h3>
+                    <h3>Action</h3>
+                    <h3>Adventure</h3>
+                    <h3>Supernatural Fantasy</h3>
+                </div>
+
+                <div class="rating">
+                    <div class="imdb"><img src="imdb.png" alt="imdb logo"></div>
+                    <h3 id="main-rating">7.3/10</h3>
+                    <div class="star"><img src="star.png" alt="star"></div>
+                </div>
+
+                <button>Watch Now</button>
+            </div>
+        </div>
+
+        <div class="line"></div>
+
+        <div class="carousel">
+            <div class="left-button">
+                <button type="button"><img src="arrow.png" alt="arrow"></button>
+            </div>
+
+            <div class="inside-carousel">
+                <div class="films-track">
+                    <div class="film-card" data-film-id="avatartwo">
+                        <div class="posters"><img src="avatartwo.png" alt="Avatar 2 poster"></div>
+                        <div class="overlay">
+                            <h3>Avatar: The Way of Water</h3>
+                            <h3>2022</h3>
+                            <h3>↓</h3>
+                        </div>
+                    </div>
+
+                    <div class="film-card" data-film-id="bloodlines">
+                        <div class="posters"><img src="bloodlines.jpg" alt="Bloodlines poster"></div>
+                        <div class="overlay">
+                            <h3>Final Destination: Bloodlines</h3>
+                            <h3>2024</h3>
+                            <h3>↓</h3>
+                        </div>
+                    </div>
+
+                    <div class="film-card" data-film-id="dune">
+                        <div class="posters"><img src="dune.png" alt="Dune poster"></div>
+                        <div class="overlay">
+                            <h3>Dune</h3>
+                            <h3>2021</h3>
+                            <h3>↓</h3>
+                        </div>
+                    </div>
+
+                    <div class="film-card" data-film-id="zootopiatwo">
+                        <div class="posters"><img src="zootopiatwo.jpg" alt="Zootopia 2 poster"></div>
+                        <div class="overlay">
+                            <h3>Zootopia 2</h3>
+                            <h3>2025</h3>
+                            <h3>↓</h3>
+                        </div>
+                    </div>
+
+                    <div class="film-card" data-film-id="cruella">
+                        <div class="posters"><img src="cruella.jpg" alt="Cruella poster"></div>
+                        <div class="overlay">
+                            <h3>Cruella</h3>
+                            <h3>2021</h3>
+                            <h3>↓</h3>
+                        </div>
+                    </div>
+
+                    <div class="film-card" data-film-id="insideouttwo">
+                        <div class="posters"><img src="insideouttwo.jpg" alt="Inside Out 2 poster"></div>
+                        <div class="overlay">
+                            <h3>Inside Out 2</h3>
+                            <h3>2024</h3>
+                            <h3>↓</h3>
+                        </div>
+                    </div>
+
+                    <div class="film-card" data-film-id="brainonfire">
+                        <div class="posters"><img src="brainonfire.webp" alt="Brain on Fire poster"></div>
+                        <div class="overlay">
+                            <h3>Brain on Fire</h3>
+                            <h3>2016</h3>
+                            <h3>↓</h3>
+                        </div>
+                    </div>
+
+                    <div class="film-card" data-film-id="onepiecered">
+                        <div class="posters"><img src="onepiecered.jpg" alt="One Piece Film: Red poster"></div>
+                        <div class="overlay">
+                            <h3>One Piece Film: Red</h3>
+                            <h3>2022</h3>
+                            <h3>↓</h3>
+                        </div>
+                    </div>
+
+                    <div class="film-card" data-film-id="demonslayer">
+                        <div class="posters"><img src="demonslayer.jpg" alt="Demon Slayer: Infinity Castle poster"></div>
+                        <div class="overlay">
+                            <h3>Demon Slayer: Infinity Castle</h3>
+                            <h3>2025</h3>
+                            <h3>↓</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-button">
+                <button type="button"><img src="arrow.png" alt="arrow"></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="film.js"></script>
+</body>
+</html>
